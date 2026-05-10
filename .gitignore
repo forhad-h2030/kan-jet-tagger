@@ -1,0 +1,34 @@
+data/
+results/
+logs/
+__pycache__/
+*.pyc
+*.egg-info/
+.DS_Store
+
+# Log files
+*.log
+*.out
+*.err
+
+# Published paper and LaTeX build files
+*.pdf
+*.aux
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+# Studies and experimental data
+study_kan/results/
+study_kan/logs/
+study_kan/plots/
+
+# Paper and LaTeX (Local Only)
+paper/
+published-paper/
+*.tex
+
+# User notes
+progress.md
+plan.txt
